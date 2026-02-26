@@ -1,4 +1,3 @@
-import json
 import os
 import random
 import requests
@@ -63,8 +62,5 @@ if __name__ == "__main__":
         num_domains = 3000
     category_name = f"automation_created_{random.randint(0,10000)}"
     domains = create_domain(num_domains=int(num_domains))
-    size_bytes = sys.getsizeof(domains)
-    size_mb = size_bytes / (1024 * 1024)
-    print(f"{size_mb:.2f} MB")
-    # create_url(category_name=category_name, domains=domains)
+    create_url(category_name=category_name, domains=domains)
     print(f"Created Custom URL Category {category_name} in {FOLDER}")
