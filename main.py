@@ -53,6 +53,7 @@ def create_url(category_name, domains):
     response = requests.post(CREATE_URL_CATEGORY_API, headers=HEADERS, json=payload)
     print(response.text)
 
+
 if __name__ == "__main__":
     create_token()
     num_domains = input(
