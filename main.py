@@ -51,7 +51,9 @@ def create_url(category_name, domains):
         "folder": FOLDER,
     }
     response = requests.post(CREATE_URL_CATEGORY_API, headers=HEADERS, json=payload)
-    print(response.text)
+    if "_errors" in response.text:
+        print(response.text)
+        sys.exit(0)
 
 
 if __name__ == "__main__":
